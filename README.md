@@ -89,9 +89,13 @@ spaces, or other punctuation.  This constraint ensures tokens are
 unambiguous, easy to compare, and safe for use in URIs and
 structured data formats.
 
-Tokens MUST be compared case-insensitively for lookup purposes,
-but MUST be stored and transmitted in their registered lowercase
-form.
+Implementations that create a SERVICE-TYPE value from this registry
+MUST use the registered lowercase form.  Values MUST be compared
+case-insensitively when looking them up in the registry.  Because
+{{Section 4.9 of RFC9554}} defines the parameter value as
+case-sensitive, implementations MUST preserve the letter case of
+values received from other parties, even when a value matches a
+registered token.
 
 ## Usage with IMPP
 
@@ -349,3 +353,4 @@ messaging services and protocols.
 - Validated all entries: removed clients, defunct services,
   non-IM platforms, and hardware devices
 - Added suggested URI formats for each service
+- Aligned the letter case rules with RFC 9554
