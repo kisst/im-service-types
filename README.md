@@ -32,7 +32,7 @@ service type tokens for use with the vCard IMPP property and its
 SERVICE-TYPE parameter.  The registry provides a canonical,
 deduplicated set of identifiers for instant messaging services and
 protocols, enabling interoperable exchange of IM contact details
-in vCard objects.  An initial set of 116 service type values is
+in vCard objects.  An initial set of 112 service type values is
 registered, five of them deprecated.
 
 --- middle
@@ -255,7 +255,6 @@ tokens with Status "active".
 | gap | https://gap.im | https://gap.im/username |
 | garminmessenger | https://www.garmin.com/en-US/p/893837/ | (device-paired) |
 | googlechat | https://workspace.google.com/products/chat/ | https://chat.google.com/dm/id |
-| googlemessages | https://messages.google.com | tel:+number |
 | igap | https://igap.net/ | https://igap.net/username |
 | imessage | https://support.apple.com/messages | imessage:phone-or-email |
 | imo | https://imo.im/ | (phone-number-based) |
@@ -294,12 +293,10 @@ tokens with Status "active".
 | session | https://getsession.org/ | (account-id-based) |
 | signal | https://signal.org/ | https://signal.me/#p/+number |
 | silentcircle | https://www.silentcircle.com | (app-based) |
-| simple | https://datatracker.ietf.org/wg/simple/about/ | im:user@domain |
 | simplex | https://simplex.chat | https://simplex.chat/contact#... |
 | sip | https://datatracker.ietf.org/doc/html/rfc3261 | sip:user@domain |
 | slack | https://slack.com | slack://user?team=team-id&id=user-id |
 | snapchat | https://www.snapchat.com | https://www.snapchat.com/add/user |
-| snikket | https://snikket.org | xmpp:user@instance |
 | soroush | https://soroushplus.com | (app-based) |
 | status | https://status.app | https://status.app/u/... |
 | stealthtalk | https://stealthtalk.com | (app-based) |
@@ -313,11 +310,10 @@ tokens with Status "active".
 | troopmessenger | https://www.troopmessenger.com | (instance-specific) |
 | twinme | https://www.twin.me | (peer-based) |
 | utopia | https://u.is/en/ | (app-based) |
-| veilid | https://veilid.com | (public-key-based) |
+| veilidchat | https://veilid.com/chat/ | (public-key-based) |
 | viber | https://www.viber.com | viber://chat?number=+number |
 | vkmessenger | https://vk.ru | https://vk.me/id123456 |
 | vkteams | https://workspace.vk.ru/messenger/ | (instance-specific) |
-| waku | https://waku.org | (protocol-specific) |
 | webexmessaging | https://www.webex.com/team-collaboration.html | webexteams://im?email=email |
 | wechat | https://www.wechat.com | (app-based) |
 | wecom | https://work.weixin.qq.com | (enterprise-specific) |
@@ -326,7 +322,7 @@ tokens with Status "active".
 | wire | https://wire.com | wire://user/domain/user-id |
 | xmpp | https://xmpp.org | xmpp:user@domain |
 | xmtp | https://xmtp.org | (protocol-specific) |
-| yalla | https://www.yalla.com | (app-based) |
+| yallachat | https://www.yallachat.com/ | (app-based) |
 | zalo | https://zalo.me | https://zalo.me/username |
 | zangi | https://zangi.com | (app-based) |
 | zoommessaging | https://www.zoom.com/en/products/team-chat/ | (instance-specific) |
