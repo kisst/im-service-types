@@ -112,14 +112,14 @@ Examples:
 
 ~~~
 IMPP;SERVICE-TYPE=xmpp:xmpp:alice@example.com
-IMPP;SERVICE-TYPE=signal:tel:+15551234567
+IMPP;SERVICE-TYPE=signal:https://signal.me/#p/+15551234567
 IMPP;SERVICE-TYPE=matrix:matrix:u/alice:example.com
 IMPP;SERVICE-TYPE=telegram:https://t.me/alice
 IMPP;SERVICE-TYPE=discord:https://discord.com/users/123456789
 IMPP;SERVICE-TYPE=irc:irc://irc.libera.chat/alice
 IMPP;SERVICE-TYPE=simplex:https://simplex.chat/contact#...
 IMPP;SERVICE-TYPE=threema:https://threema.id/ABCD1234
-IMPP;SERVICE-TYPE=whatsapp:https://wa.me/+15551234567
+IMPP;SERVICE-TYPE=whatsapp:https://wa.me/15551234567
 IMPP;SERVICE-TYPE=sip:sip:alice@example.com
 ~~~
 
@@ -224,10 +224,10 @@ tokens.  All entries have Status "active".
 | activitypub | https://www.w3.org/TR/activitypub/ | https://instance/@user |
 | adamantmessenger | https://adamant.im | https://msg.adamant.im/?address=U... |
 | ayoba | https://www.ayoba.me | (phone-number-based) |
-| bale | https://bale.ai | https://bale.ai/username |
-| berty | https://berty.tech | berty://id/... |
+| bale | https://bale.ai | https://ble.ir/username |
+| berty | https://berty.tech | https://berty.tech/id#contact/... |
 | bip | https://bip.com | (phone-number-based) |
-| bitchat | https://mesh.im | (peer-identity-based) |
+| bitchat | https://bitchat.free | (peer-identity-based) |
 | blockscan | https://chat.blockscan.com | (ethereum-address-based) |
 | botim | https://botim.me | (phone-number-based) |
 | briar | https://briarproject.org | briar://... |
@@ -237,20 +237,20 @@ tokens.  All entries have Status "active".
 | campfire | https://once.com/campfire | (instance-specific) |
 | chanty | https://www.chanty.com | (instance-specific) |
 | chatwork | https://go.chatwork.com | https://www.chatwork.com/#!rid... |
-| chitchatter | https://chitchatter.im | https://chitchatter.im/room-id |
+| chitchatter | https://chitchatter.im | https://chitchatter.im/public/room-id |
 | ciscojabber | https://www.cisco.com/c/en/us/products/unified-communications/jabber/index.html | xmpp:user@domain |
 | cliq | https://www.zoho.com/cliq/ | (instance-specific) |
 | comm | https://comm.app | https://comm.app/invite/... |
 | confide | https://getconfide.com | (app-based) |
 | cwtch | https://docs.cwtch.im | (tor-onion-based) |
 | databag | https://github.com/balzack/databag | (instance-specific) |
-| deltachat | https://delta.chat | (email-address-based) |
+| deltachat | https://delta.chat | https://i.delta.chat/#... |
 | didcomm | https://didcomm.org | did:method:identifier |
-| dingtalk | https://www.dingtalk.com | dingtalk://dingtalkclient/... |
+| dingtalk | https://www.dingtalk.com | dingtalk://dingtalkclient/action/sendmsg?dingtalk_id=id |
 | discord | https://discord.com | https://discord.com/users/id |
 | eitaa | https://eitaa.com | https://eitaa.com/username |
-| facebookmessenger | https://www.messenger.com | https://m.me/username |
-| feishu | https://www.feishu.cn | feishu://... |
+| facebookmessenger | https://www.meta.com/messenger/ | https://m.me/username |
+| feishu | https://www.feishu.cn | https://applink.feishu.cn/client/chat/open?openId=id |
 | fleep | https://fleep.io | (instance-specific) |
 | flock | https://www.flock.com | (instance-specific) |
 | gadugadu | https://gg.pl | gg:user_id |
@@ -264,24 +264,24 @@ tokens.  All entries have Status "active".
 | imo | https://imo.im/ | (phone-number-based) |
 | irc | https://datatracker.ietf.org/doc/html/rfc1459 | irc://server/channel or ircs:// |
 | jami | https://jami.net/ | jami:username-or-hash |
-| jiochat | https://www.jiochat.com/ | (phone-number-based) |
+| jiochat | https://www.jio.com/apps/jiochat/ | (phone-number-based) |
 | kakaotalk | https://www.kakaocorp.com/page/service/service/kakaotalk | https://open.kakao.com/o/id |
 | katzenpost | https://katzenpost.network/ | (protocol-specific) |
-| keet | https://keet.io/ | (invite-key-based) |
+| keet | https://keet.io/ | https://keet.io/chat#... |
 | keybase | https://keybase.io/ | https://keybase.io/username |
 | kik | https://www.kik.com/ | https://kik.me/username |
-| lark | https://www.larksuite.com/ | (instance-specific) |
-| line | https://line.me/en/ | https://line.me/ti/p/username |
-| lxmf | https://github.com/markqvist/LXMF | lxmf:address |
+| lark | https://www.larksuite.com/ | https://applink.larksuite.com/client/chat/open?openId=id |
+| line | https://line.me/en/ | https://line.me/R/ti/p/line-id |
+| lxmf | https://github.com/markqvist/LXMF | (destination-hash-based) |
 | matrix | https://matrix.org/ | matrix:u/user:server |
-| mattermost | https://mattermost.com/ | https://instance/channels/ch |
+| mattermost | https://mattermost.com/ | mattermost://instance/team/messages/@username |
 | meshtastic | https://meshtastic.org/ | (node-id-based) |
-| microsoftteams | https://www.microsoft.com/microsoft-teams/ | msteams:/l/chat/0/0?users=email |
-| mixin | https://mixin.one/ | mixin://users/id |
+| microsoftteams | https://www.microsoft.com/microsoft-teams/ | https://teams.microsoft.com/l/chat/0/0?users=email |
+| mixin | https://messenger.mixin.one/ | mixin://users/id |
 | moyaapp | https://moya.app/ | (phone-number-based) |
 | nextcloudtalk | https://nextcloud.com/talk/ | https://instance/call/token |
 | nostr | https://nostr.com/ | nostr:npub... |
-| olvid | https://olvid.io/ | https://invitation.olvid.io/... |
+| olvid | https://olvid.io/ | https://invitation.olvid.io/#... |
 | potatochat | https://www.potato.im/ | (app-based) |
 | pronto | https://pronto.io/ | (instance-specific) |
 | pumble | https://pumble.com/ | (instance-specific) |
@@ -290,28 +290,28 @@ tokens.  All entries have Status "active".
 | quiet | https://tryquiet.org/ | (invite-code-based) |
 | rcs | https://www.gsma.com/solutions-and-impact/technologies/networks/rcs/ | tel:+number |
 | retroshare | https://retroshare.cc/ | (peer-key-based) |
-| ricochetrefresh | https://www.ricochetrefresh.net/ | ricochet:onion-address |
-| ringcentral | https://www.ringcentral.com/ | (instance-specific) |
-| rocketchat | https://www.rocket.chat/ | https://instance/user/username |
+| ricochetrefresh | https://www.ricochetrefresh.net/ | ricochet:onion-service-id |
+| ringcentral | https://www.ringcentral.com/ | https://app.ringcentral.com/chat/chat-id |
+| rocketchat | https://rocketchat.com/ | https://instance/direct/username |
 | rubika | https://rubika.ir/ | (app-based) |
-| session | https://getsession.org/ | session:session-id |
+| session | https://getsession.org/ | (account-id-based) |
 | signal | https://signal.org/ | https://signal.me/#p/+number |
 | silentcircle | https://www.silentcircle.com | (app-based) |
 | simple | https://datatracker.ietf.org/wg/simple/about/ | im:user@domain |
 | simplex | https://simplex.chat | https://simplex.chat/contact#... |
 | sip | https://datatracker.ietf.org/doc/html/rfc3261 | sip:user@domain |
-| slack | https://slack.com | https://team.slack.com/ |
+| slack | https://slack.com | slack://user?team=team-id&id=user-id |
 | snapchat | https://www.snapchat.com | https://www.snapchat.com/add/user |
 | snikket | https://snikket.org | xmpp:user@instance |
 | soroush | https://soroushplus.com | (app-based) |
-| status | https://status.app | (ethereum-address-based) |
+| status | https://status.app | https://status.app/u/... |
 | stealthtalk | https://stealthtalk.com | (app-based) |
 | steamfriends | https://store.steampowered.com/chat | https://steamcommunity.com/id/user |
 | stoat | https://stoat.chat/ | (instance-specific) |
-| symphony | https://symphony.com | (instance-specific) |
+| symphony | https://symphony.com | https://open.symphony.com/?startChat=user-id |
 | telegram | https://telegram.org | https://t.me/username |
-| threema | https://threema.ch | https://threema.id/XXXXXXXX |
-| tinode | https://tinode.co | (instance-specific) |
+| threema | https://threema.com | https://threema.id/XXXXXXXX |
+| tinode | https://tinode.co | tinode:topic/user-id |
 | tox | https://tox.chat | tox:tox-id |
 | troopmessenger | https://www.troopmessenger.com | (instance-specific) |
 | twinme | https://www.twin.me | (peer-based) |
@@ -319,23 +319,23 @@ tokens.  All entries have Status "active".
 | utopia | https://u.is/en/ | (app-based) |
 | veilid | https://veilid.com | (public-key-based) |
 | viber | https://www.viber.com | viber://chat?number=+number |
-| vkmessenger | https://vk.com/messenger | https://vk.me/username |
-| vkteams | https://biz.mail.ru/teams | (instance-specific) |
+| vkmessenger | https://vk.ru | https://vk.me/id123456 |
+| vkteams | https://workspace.vk.ru/messenger/ | (instance-specific) |
 | waku | https://waku.org | (protocol-specific) |
-| webexmessaging | https://www.webex.com/team-collaboration.html | (instance-specific) |
-| wechat | https://www.wechat.com | weixin://dl/chat?username |
+| webexmessaging | https://www.webex.com/team-collaboration.html | webexteams://im?email=email |
+| wechat | https://www.wechat.com | (app-based) |
 | wecom | https://work.weixin.qq.com | (enterprise-specific) |
-| whatsapp | https://www.whatsapp.com | https://wa.me/+number |
+| whatsapp | https://www.whatsapp.com | https://wa.me/number |
 | wickr | https://aws.amazon.com/wickr/ | (enterprise-specific) |
-| wire | https://wire.com | (app-based) |
+| wire | https://wire.com | wire://user/domain/user-id |
 | xmpp | https://xmpp.org | xmpp:user@domain |
-| xmtp | https://xmtp.org | https://xmtp.chat/dm/0x... |
+| xmtp | https://xmtp.org | (protocol-specific) |
 | yalla | https://www.yalla.com | (app-based) |
 | yandexmessenger | https://360.yandex.com/business/messenger/ | (enterprise-specific) |
 | zalo | https://zalo.me | https://zalo.me/username |
 | zangi | https://zangi.com | (app-based) |
 | zoommessaging | https://www.zoom.com/en/products/team-chat/ | (instance-specific) |
-| zulip | https://zulip.com | https://instance/#narrow/dm/user |
+| zulip | https://zulip.com | https://instance/#narrow/dm/user-id |
 
 --- back
 
