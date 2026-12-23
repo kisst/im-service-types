@@ -5,7 +5,7 @@ category: std
 ipr: trust200902
 submissiontype: IETF
 docname: draft-kisst-calext-im-service-type-00
-date: 2026-04-07
+date: 2026-12-23
 area: ART
 workgroup: calext
 keyword:
@@ -32,7 +32,7 @@ service type tokens for use with the vCard IMPP property and its
 SERVICE-TYPE parameter.  The registry provides a canonical,
 deduplicated set of identifiers for instant messaging services and
 protocols, enabling interoperable exchange of IM contact details
-in vCard objects.  An initial set of 106 service type values is
+in vCard objects.  An initial set of 173 service type values is
 registered.
 
 --- middle
@@ -89,9 +89,13 @@ spaces, or other punctuation.  This constraint ensures tokens are
 unambiguous, easy to compare, and safe for use in URIs and
 structured data formats.
 
-Tokens MUST be compared case-insensitively for lookup purposes,
-but MUST be stored and transmitted in their registered lowercase
-form.
+Implementations that create a SERVICE-TYPE value from this registry
+MUST use the registered lowercase form.  Values MUST be compared
+case-insensitively when looking them up in the registry.  Because
+{{Section 4.9 of RFC9554}} defines the parameter value as
+case-sensitive, implementations MUST preserve the letter case of
+values received from other parties, even when a value matches a
+registered token.
 
 ## Usage with IMPP
 
@@ -108,14 +112,14 @@ Examples:
 
 ~~~
 IMPP;SERVICE-TYPE=xmpp:xmpp:alice@example.com
-IMPP;SERVICE-TYPE=signal:tel:+15551234567
+IMPP;SERVICE-TYPE=signal:https://signal.me/#p/+15551234567
 IMPP;SERVICE-TYPE=matrix:matrix:u/alice:example.com
 IMPP;SERVICE-TYPE=telegram:https://t.me/alice
 IMPP;SERVICE-TYPE=discord:https://discord.com/users/123456789
 IMPP;SERVICE-TYPE=irc:irc://irc.libera.chat/alice
 IMPP;SERVICE-TYPE=simplex:https://simplex.chat/contact#...
 IMPP;SERVICE-TYPE=threema:https://threema.id/ABCD1234
-IMPP;SERVICE-TYPE=whatsapp:https://wa.me/+15551234567
+IMPP;SERVICE-TYPE=whatsapp:https://wa.me/15551234567
 IMPP;SERVICE-TYPE=sip:sip:alice@example.com
 ~~~
 
@@ -219,11 +223,16 @@ tokens.  All entries have Status "active".
 | 2go | https://www.2go.im | (phone-number-based) |
 | activitypub | https://www.w3.org/TR/activitypub/ | https://instance/@user |
 | adamantmessenger | https://adamant.im | https://msg.adamant.im/?address=U... |
-| ayoba | https://www.ayoba.me | (phone-number-based) |
-| bale | https://bale.ai | https://bale.ai/username |
-| berty | https://berty.tech | berty://id/... |
+| aitu | https://aitu.io | (phone-number-based) |
+| arattai | https://www.arattai.in | (phone-number-based) |
+| armortext | https://armortext.com | (instance-specific) |
+| bale | https://bale.ai | https://ble.ir/username |
+| balsio | https://www.balsio.com | (email-address-based) |
+| bbmenterprise | https://www.blackberry.com/us/en/support/enterprise-apps/bbm-enterprise | (app-based) |
+| bchat | https://bchat.beldex.io | (app-based) |
+| berty | https://berty.tech | https://berty.tech/id#contact/... |
 | bip | https://bip.com | (phone-number-based) |
-| bitchat | https://mesh.im | (peer-identity-based) |
+| bitchat | https://bitchat.free | (peer-identity-based) |
 | blockscan | https://chat.blockscan.com | (ethereum-address-based) |
 | botim | https://botim.me | (phone-number-based) |
 | briar | https://briarproject.org | briar://... |
@@ -231,107 +240,159 @@ tokens.  All entries have Status "active".
 | brosix | https://www.brosix.com | (instance-specific) |
 | cabal | https://cabal.chat | cabal://key |
 | campfire | https://once.com/campfire | (instance-specific) |
+| cellcrypt | https://www.cellcrypt.com | (instance-specific) |
+| celo | https://www.celohealth.com | (app-based) |
 | chanty | https://www.chanty.com | (instance-specific) |
 | chatwork | https://go.chatwork.com | https://www.chatwork.com/#!rid... |
-| chitchatter | https://chitchatter.im | https://chitchatter.im/room-id |
+| chitchatter | https://chitchatter.im | https://chitchatter.im/public/room-id |
 | ciscojabber | https://www.cisco.com/c/en/us/products/unified-communications/jabber/index.html | xmpp:user@domain |
 | cliq | https://www.zoho.com/cliq/ | (instance-specific) |
+| comera | https://mycomera.com | (phone-number-based) |
 | comm | https://comm.app | https://comm.app/invite/... |
-| confide | https://getconfide.com | (app-based) |
+| compass | https://getcompass.com | (instance-specific) |
+| coolapp | https://coolapp.com.kh | https://me.coolapp.chat/#acc/id |
 | cwtch | https://docs.cwtch.im | (tor-onion-based) |
 | databag | https://github.com/balzack/databag | (instance-specific) |
-| deltachat | https://delta.chat | (email-address-based) |
+| daze | https://daze.chat | (app-based) |
+| deltachat | https://delta.chat | https://i.delta.chat/#... |
 | didcomm | https://didcomm.org | did:method:identifier |
-| dingtalk | https://www.dingtalk.com | dingtalk://dingtalkclient/... |
+| dingtalk | https://www.dingtalk.com | dingtalk://dingtalkclient/action/sendmsg?dingtalk_id=id |
+| direct4b | https://direct4b.com/ja/ | (instance-specific) |
 | discord | https://discord.com | https://discord.com/users/id |
+| doctolibconnect | https://connect.doctolib.com | (app-based) |
+| dust | https://usedust.com | (app-based) |
 | eitaa | https://eitaa.com | https://eitaa.com/username |
-| facebookmessenger | https://www.messenger.com | https://m.me/username |
-| feishu | https://www.feishu.cn | feishu://... |
+| elgana | https://business.ntt-west.co.jp/service/assist/elgana/ | (instance-specific) |
+| elyments | https://www.elyments.com | (app-based) |
+| express | https://express.ms | (instance-specific) |
+| facebookmessenger | https://www.meta.com/messenger/ | https://m.me/username |
+| feishu | https://www.feishu.cn | https://applink.feishu.cn/client/chat/open?openId=id |
 | fleep | https://fleep.io | (instance-specific) |
 | flock | https://www.flock.com | (instance-specific) |
+| fluxer | https://fluxer.com | (instance-specific) |
 | gadugadu | https://gg.pl | gg:user_id |
 | gap | https://gap.im | https://gap.im/username |
 | garminmessenger | https://www.garmin.com/en-US/p/893837/ | (device-paired) |
+| gemspace | https://gemspace.com | (app-based) |
+| germdm | https://www.germnetwork.com | (app-based) |
+| ginlo | https://www.ginlo.net | (app-based) |
+| gochat | https://www.gochatapp.net/en/index.jsp | (phone-number-based) |
 | googlechat | https://workspace.google.com/products/chat/ | https://chat.google.com/dm/id |
-| googlemessages | https://messages.google.com | tel:+number |
-| guilded | https://www.guilded.gg | https://www.guilded.gg/u/username |
+| groupme | https://groupme.com | (app-based) |
+| icechat | https://www.ice.com/technology/instant-message | (instance-specific) |
 | igap | https://igap.net/ | https://igap.net/username |
 | imessage | https://support.apple.com/messages | imessage:phone-or-email |
 | imo | https://imo.im/ | (phone-number-based) |
+| incircle | https://www.bluetec.co.jp/incircle/ | (instance-specific) |
+| instantbloomberg | https://professional.bloomberg.com/products/bloomberg-terminal/collaboration-tools/instant-bloomberg | (instance-specific) |
 | irc | https://datatracker.ietf.org/doc/html/rfc1459 | irc://server/channel or ircs:// |
 | jami | https://jami.net/ | jami:username-or-hash |
-| jiochat | https://www.jiochat.com/ | (phone-number-based) |
+| jandi | https://www.jandi.com | (instance-specific) |
+| jiochat | https://www.jio.com/apps/jiochat/ | (phone-number-based) |
+| juiker | https://www.juiker.tw | (app-based) |
 | kakaotalk | https://www.kakaocorp.com/page/service/service/kakaotalk | https://open.kakao.com/o/id |
+| kakaowork | https://www.kakaowork.com | (instance-specific) |
 | katzenpost | https://katzenpost.network/ | (protocol-specific) |
-| keet | https://keet.io/ | (invite-key-based) |
+| keet | https://keet.io/ | https://keet.io/chat#... |
 | keybase | https://keybase.io/ | https://keybase.io/username |
 | kik | https://www.kik.com/ | https://kik.me/username |
-| lark | https://www.larksuite.com/ | (instance-specific) |
-| line | https://line.me/en/ | https://line.me/ti/p/username |
-| lxmf | https://github.com/markqvist/LXMF | lxmf:address |
+| kinzoo | https://www.kinzoo.com | (app-based) |
+| lark | https://www.larksuite.com/ | https://applink.larksuite.com/client/chat/open?openId=id |
+| line | https://line.me/en/ | https://line.me/R/ti/p/line-id |
+| lineworks | https://line-works.com | (instance-specific) |
+| lotuschat | https://lotuschat.vn | (phone-number-based) |
+| lxmf | https://github.com/markqvist/LXMF | (destination-hash-based) |
 | matrix | https://matrix.org/ | matrix:u/user:server |
-| mattermost | https://mattermost.com/ | https://instance/channels/ch |
+| mattermost | https://mattermost.com/ | mattermost://instance/team/messages/@username |
+| max | https://max.ru | https://max.ru/u/profile-hash |
+| meshcore | https://meshcore.io | meshcore://contact/add?name=name&public_key=key&type=1 |
 | meshtastic | https://meshtastic.org/ | (node-id-based) |
-| microsoftteams | https://www.microsoft.com/microsoft-teams/ | msteams:/l/chat/0/0?users=email |
-| mixin | https://mixin.one/ | mixin://users/id |
+| michat | https://www.michat.sg | (app-based) |
+| microsoftteams | https://www.microsoft.com/microsoft-teams/ | https://teams.microsoft.com/l/chat/0/0?users=email |
+| mixin | https://messenger.mixin.one/ | mixin://users/id |
 | moyaapp | https://moya.app/ | (phone-number-based) |
+| mplusmessenger | https://www.mplusapp.com | (phone-number-based) |
+| mychat | https://nsoft-s.com/en/ | (instance-specific) |
+| nateon | https://nateonweb.nate.com | (app-based) |
+| nerimity | https://nerimity.com | https://nerimity.com/app/profile/user-id |
+| netsfere | https://www.netsfere.com | (instance-specific) |
 | nextcloudtalk | https://nextcloud.com/talk/ | https://instance/call/token |
 | nostr | https://nostr.com/ | nostr:npub... |
-| olvid | https://olvid.io/ | https://invitation.olvid.io/... |
+| olvid | https://olvid.io/ | https://invitation.olvid.io/#... |
+| openchat | https://oc.app | https://oc.app/user/user-id |
+| oriz | https://oriz.tj | (phone-number-based) |
+| osmium | https://osmium.chat | https://osm.pm/i/invite-id |
+| outputmessenger | https://www.outputmessenger.com | (instance-specific) |
+| pachca | https://pachca.com | (instance-specific) |
 | potatochat | https://www.potato.im/ | (app-based) |
 | pronto | https://pronto.io/ | (instance-specific) |
+| pryvate | https://pryvatemessenger.com | (app-based) |
 | pumble | https://pumble.com/ | (instance-specific) |
 | qaul | https://qaul.net/ | (peer-identity-based) |
 | qq | https://im.qq.com/ | tencent://message/?uin=number |
 | quiet | https://tryquiet.org/ | (invite-code-based) |
 | rcs | https://www.gsma.com/solutions-and-impact/technologies/networks/rcs/ | tel:+number |
+| realtyme | https://www.realtyme.com | (instance-specific) |
 | retroshare | https://retroshare.cc/ | (peer-key-based) |
-| ricochetrefresh | https://www.ricochetrefresh.net/ | ricochet:onion-address |
-| ringcentral | https://www.ringcentral.com/ | (instance-specific) |
-| rocketchat | https://www.rocket.chat/ | https://instance/user/username |
+| ricochetrefresh | https://www.ricochetrefresh.net/ | ricochet:onion-service-id |
+| ringcentral | https://www.ringcentral.com/ | https://app.ringcentral.com/chat/chat-id |
+| rocketchat | https://rocketchat.com/ | https://instance/direct/username |
+| rootapp | https://www.rootapp.com | (app-based) |
 | rubika | https://rubika.ir/ | (app-based) |
-| session | https://getsession.org/ | session:session-id |
+| ryver | https://ryver.com | (instance-specific) |
+| saltim | https://saltcommunications.com | (instance-specific) |
+| sametime | https://www.hcl-software.com/sametime | (instance-specific) |
+| sandes | https://www.sandes.gov.in | (phone-number-based) |
+| session | https://getsession.org/ | (account-id-based) |
 | signal | https://signal.org/ | https://signal.me/#p/+number |
 | silentcircle | https://www.silentcircle.com | (app-based) |
-| simple | https://datatracker.ietf.org/wg/simple/about/ | im:user@domain |
 | simplex | https://simplex.chat | https://simplex.chat/contact#... |
 | sip | https://datatracker.ietf.org/doc/html/rfc3261 | sip:user@domain |
-| slack | https://slack.com | https://team.slack.com/ |
+| slack | https://slack.com | slack://user?team=team-id&id=user-id |
 | snapchat | https://www.snapchat.com | https://www.snapchat.com/add/user |
-| snikket | https://snikket.org | xmpp:user@instance |
 | soroush | https://soroushplus.com | (app-based) |
-| status | https://status.app | (ethereum-address-based) |
+| stashcat | https://stashcat.com | (instance-specific) |
+| status | https://status.app | https://status.app/u/... |
 | stealthtalk | https://stealthtalk.com | (app-based) |
 | steamfriends | https://store.steampowered.com/chat | https://steamcommunity.com/id/user |
 | stoat | https://stoat.chat/ | (instance-specific) |
-| symphony | https://symphony.com | (instance-specific) |
+| symphony | https://symphony.com | https://open.symphony.com/?startChat=user-id |
+| teamplus | https://www.teamplus.tech | (instance-specific) |
+| teamwire | https://teamwire.eu | (instance-specific) |
 | telegram | https://telegram.org | https://t.me/username |
-| threema | https://threema.ch | https://threema.id/XXXXXXXX |
-| tinode | https://tinode.co | (instance-specific) |
+| teleguard | https://teleguard.com | (app-based) |
+| threema | https://threema.com | https://threema.id/XXXXXXXX |
+| tigerconnect | https://tigerconnect.com | (instance-specific) |
+| tinode | https://tinode.co | tinode:topic/user-id |
+| tlon | https://tlon.io | (app-based) |
+| tocaro | https://tocaro.im | (instance-specific) |
+| todus | https://www.todus.cu | (phone-number-based) |
 | tox | https://tox.chat | tox:tox-id |
+| trillian | https://trillian.im | (app-based) |
 | troopmessenger | https://www.troopmessenger.com | (instance-specific) |
 | twinme | https://www.twin.me | (peer-based) |
-| twist | https://twist.com | (instance-specific) |
 | utopia | https://u.is/en/ | (app-based) |
-| veilid | https://veilid.com | (public-key-based) |
+| valour | https://valour.gg | (app-based) |
+| veilidchat | https://veilid.com/chat/ | (public-key-based) |
 | viber | https://www.viber.com | viber://chat?number=+number |
-| vkmessenger | https://vk.com/messenger | https://vk.me/username |
-| vkteams | https://biz.mail.ru/teams | (instance-specific) |
-| waku | https://waku.org | (protocol-specific) |
-| webexmessaging | https://www.webex.com/team-collaboration.html | (instance-specific) |
-| wechat | https://www.wechat.com | weixin://dl/chat?username |
+| vkmessenger | https://vk.ru | https://vk.me/id123456 |
+| vkteams | https://workspace.vk.ru/messenger/ | (instance-specific) |
+| webexmessaging | https://www.webex.com/team-collaboration.html | webexteams://im?email=email |
+| wechat | https://www.wechat.com | (app-based) |
 | wecom | https://work.weixin.qq.com | (enterprise-specific) |
-| whatsapp | https://www.whatsapp.com | https://wa.me/+number |
+| welink | https://www.huaweicloud.com/product/welink.html | (instance-specific) |
+| whatsapp | https://www.whatsapp.com | https://wa.me/number |
 | wickr | https://aws.amazon.com/wickr/ | (enterprise-specific) |
-| wire | https://wire.com | (app-based) |
+| wire | https://wire.com | wire://user/domain/user-id |
+| wowtalk | https://www.wowtalk.jp | (instance-specific) |
 | xmpp | https://xmpp.org | xmpp:user@domain |
-| xmtp | https://xmtp.org | https://xmtp.chat/dm/0x... |
-| yalla | https://www.yalla.com | (app-based) |
-| yandexmessenger | https://360.yandex.com/business/messenger/ | (enterprise-specific) |
+| xmtp | https://xmtp.org | (protocol-specific) |
+| yallachat | https://www.yallachat.com/ | (app-based) |
 | zalo | https://zalo.me | https://zalo.me/username |
 | zangi | https://zangi.com | (app-based) |
+| zenzap | https://www.zenzap.co | (instance-specific) |
 | zoommessaging | https://www.zoom.com/en/products/team-chat/ | (instance-specific) |
-| zulip | https://zulip.com | https://instance/#narrow/dm/user |
+| zulip | https://zulip.com | https://instance/#narrow/dm/user-id |
 
 --- back
 
@@ -349,3 +410,7 @@ messaging services and protocols.
 - Validated all entries: removed clients, defunct services,
   non-IM platforms, and hardware devices
 - Added suggested URI formats for each service
+- Revalidated all entries in December 2026: added missing services,
+  removed closed ones, clients and duplicates, and corrected
+  reference URLs and suggested URIs
+- Aligned the letter case rules with RFC 9554
