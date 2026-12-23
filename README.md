@@ -5,7 +5,7 @@ category: std
 ipr: trust200902
 submissiontype: IETF
 docname: draft-kisst-calext-im-service-type-00
-date: 2026-04-07
+date: 2026-12-23
 area: ART
 workgroup: calext
 keyword:
@@ -423,4 +423,7 @@ messaging services and protocols.
 - Validated all entries: removed clients, defunct services,
   non-IM platforms, and hardware devices
 - Added suggested URI formats for each service
+- Revalidated all entries in December 2026: added missing services,
+  deprecated closed ones, removed clients and duplicates, and
+  corrected reference URLs and suggested URIs
 - Aligned the letter case rules with RFC 9554
