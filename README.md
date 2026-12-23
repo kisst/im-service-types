@@ -32,8 +32,8 @@ service type tokens for use with the vCard IMPP property and its
 SERVICE-TYPE parameter.  The registry provides a canonical,
 deduplicated set of identifiers for instant messaging services and
 protocols, enabling interoperable exchange of IM contact details
-in vCard objects.  An initial set of 175 service type values is
-registered, two of them deprecated.
+in vCard objects.  An initial set of 174 service type values is
+registered, one of them deprecated.
 
 --- middle
 
@@ -401,7 +401,6 @@ suggested.
 
 | Token | Reference URL | Reason |
 |-------|---------------|--------|
-| twist | https://twist.com | Closes on 2027-03-01 |
 | yandexmessenger | https://yandex.ru/support/messenger/ | Merged into Yandex Telemost in September 2026 |
 
 --- back
