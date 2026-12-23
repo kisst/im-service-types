@@ -32,8 +32,8 @@ service type tokens for use with the vCard IMPP property and its
 SERVICE-TYPE parameter.  The registry provides a canonical,
 deduplicated set of identifiers for instant messaging services and
 protocols, enabling interoperable exchange of IM contact details
-in vCard objects.  An initial set of 178 service type values is
-registered, five of them deprecated.
+in vCard objects.  An initial set of 177 service type values is
+registered, four of them deprecated.
 
 --- middle
 
@@ -401,7 +401,6 @@ suggested.
 
 | Token | Reference URL | Reason |
 |-------|---------------|--------|
-| ayoba | https://www.ayoba.me | Being phased out by its operator; withdrawn from app stores in March 2026 |
 | confide | https://getconfide.com | No longer maintained |
 | guilded | https://www.guilded.gg | Shut down on 2025-12-19 |
 | twist | https://twist.com | Closes on 2027-03-01 |
