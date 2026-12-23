@@ -411,6 +411,6 @@ messaging services and protocols.
   non-IM platforms, and hardware devices
 - Added suggested URI formats for each service
 - Revalidated all entries in December 2026: added missing services,
-  deprecated closed ones, removed clients and duplicates, and
-  corrected reference URLs and suggested URIs
+  removed closed ones, clients and duplicates, and corrected
+  reference URLs and suggested URIs
 - Aligned the letter case rules with RFC 9554
