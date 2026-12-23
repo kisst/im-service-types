@@ -33,7 +33,7 @@ SERVICE-TYPE parameter.  The registry provides a canonical,
 deduplicated set of identifiers for instant messaging services and
 protocols, enabling interoperable exchange of IM contact details
 in vCard objects.  An initial set of 116 service type values is
-registered.
+registered, five of them deprecated.
 
 --- middle
 
@@ -216,14 +216,13 @@ Each entry in the registry contains the following fields:
 ### Initial Registry Contents
 
 The following table contains the initial set of IM service type
-tokens.  All entries have Status "active".
+tokens with Status "active".
 
 | Token | Reference URL | Suggested URI |
 |-------|---------------|---------------|
 | 2go | https://www.2go.im | (phone-number-based) |
 | activitypub | https://www.w3.org/TR/activitypub/ | https://instance/@user |
 | adamantmessenger | https://adamant.im | https://msg.adamant.im/?address=U... |
-| ayoba | https://www.ayoba.me | (phone-number-based) |
 | bale | https://bale.ai | https://ble.ir/username |
 | berty | https://berty.tech | https://berty.tech/id#contact/... |
 | bip | https://bip.com | (phone-number-based) |
@@ -241,7 +240,6 @@ tokens.  All entries have Status "active".
 | ciscojabber | https://www.cisco.com/c/en/us/products/unified-communications/jabber/index.html | xmpp:user@domain |
 | cliq | https://www.zoho.com/cliq/ | (instance-specific) |
 | comm | https://comm.app | https://comm.app/invite/... |
-| confide | https://getconfide.com | (app-based) |
 | cwtch | https://docs.cwtch.im | (tor-onion-based) |
 | databag | https://github.com/balzack/databag | (instance-specific) |
 | deltachat | https://delta.chat | https://i.delta.chat/#... |
@@ -258,7 +256,6 @@ tokens.  All entries have Status "active".
 | garminmessenger | https://www.garmin.com/en-US/p/893837/ | (device-paired) |
 | googlechat | https://workspace.google.com/products/chat/ | https://chat.google.com/dm/id |
 | googlemessages | https://messages.google.com | tel:+number |
-| guilded | https://www.guilded.gg | https://www.guilded.gg/u/username |
 | igap | https://igap.net/ | https://igap.net/username |
 | imessage | https://support.apple.com/messages | imessage:phone-or-email |
 | imo | https://imo.im/ | (phone-number-based) |
@@ -315,7 +312,6 @@ tokens.  All entries have Status "active".
 | tox | https://tox.chat | tox:tox-id |
 | troopmessenger | https://www.troopmessenger.com | (instance-specific) |
 | twinme | https://www.twin.me | (peer-based) |
-| twist | https://twist.com | (instance-specific) |
 | utopia | https://u.is/en/ | (app-based) |
 | veilid | https://veilid.com | (public-key-based) |
 | viber | https://www.viber.com | viber://chat?number=+number |
@@ -331,11 +327,23 @@ tokens.  All entries have Status "active".
 | xmpp | https://xmpp.org | xmpp:user@domain |
 | xmtp | https://xmtp.org | (protocol-specific) |
 | yalla | https://www.yalla.com | (app-based) |
-| yandexmessenger | https://360.yandex.com/business/messenger/ | (enterprise-specific) |
 | zalo | https://zalo.me | https://zalo.me/username |
 | zangi | https://zangi.com | (app-based) |
 | zoommessaging | https://www.zoom.com/en/products/team-chat/ | (instance-specific) |
 | zulip | https://zulip.com | https://instance/#narrow/dm/user-id |
+
+The following tokens have Status "deprecated".  They are registered
+so that existing vCards remain interpretable and the tokens are not
+reused.  New vCards SHOULD NOT use them, and no URI format is
+suggested.
+
+| Token | Reference URL | Reason |
+|-------|---------------|--------|
+| ayoba | https://www.ayoba.me | Being phased out by its operator; withdrawn from app stores in March 2026 |
+| confide | https://getconfide.com | No longer maintained |
+| guilded | https://www.guilded.gg | Shut down on 2025-12-19 |
+| twist | https://twist.com | Closes on 2027-03-01 |
+| yandexmessenger | https://yandex.ru/support/messenger/ | Merged into Yandex Telemost in September 2026 |
 
 --- back
 
