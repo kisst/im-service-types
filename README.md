@@ -32,7 +32,7 @@ service type tokens for use with the vCard IMPP property and its
 SERVICE-TYPE parameter.  The registry provides a canonical,
 deduplicated set of identifiers for instant messaging services and
 protocols, enabling interoperable exchange of IM contact details
-in vCard objects.  An initial set of 106 service type values is
+in vCard objects.  An initial set of 116 service type values is
 registered.
 
 --- middle
