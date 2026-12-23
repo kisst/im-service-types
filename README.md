@@ -32,8 +32,8 @@ service type tokens for use with the vCard IMPP property and its
 SERVICE-TYPE parameter.  The registry provides a canonical,
 deduplicated set of identifiers for instant messaging services and
 protocols, enabling interoperable exchange of IM contact details
-in vCard objects.  An initial set of 174 service type values is
-registered, one of them deprecated.
+in vCard objects.  An initial set of 173 service type values is
+registered.
 
 --- middle
 
@@ -216,7 +216,7 @@ Each entry in the registry contains the following fields:
 ### Initial Registry Contents
 
 The following table contains the initial set of IM service type
-tokens with Status "active".
+tokens.  All entries have Status "active".
 
 | Token | Reference URL | Suggested URI |
 |-------|---------------|---------------|
@@ -393,15 +393,6 @@ tokens with Status "active".
 | zenzap | https://www.zenzap.co | (instance-specific) |
 | zoommessaging | https://www.zoom.com/en/products/team-chat/ | (instance-specific) |
 | zulip | https://zulip.com | https://instance/#narrow/dm/user-id |
-
-The following tokens have Status "deprecated".  They are registered
-so that existing vCards remain interpretable and the tokens are not
-reused.  New vCards SHOULD NOT use them, and no URI format is
-suggested.
-
-| Token | Reference URL | Reason |
-|-------|---------------|--------|
-| yandexmessenger | https://yandex.ru/support/messenger/ | Merged into Yandex Telemost in September 2026 |
 
 --- back
 
